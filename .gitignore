@@ -1,0 +1,23 @@
+
+# --- migration base ignores (secrets & build output never enter git) ---
+.env
+.env.*
+*.env
+*credentials*
+*secret*
+*.key
+*.pem
+id_rsa*
+keypair*.json
+*-keypair.json
+wallet*.json
+node_modules/
+__pycache__/
+*.pyc
+target/
+dist/
+build/
+.next/
+*.log
+.DS_Store
+
