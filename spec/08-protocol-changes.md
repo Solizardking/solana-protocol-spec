@@ -35,9 +35,10 @@ activation is verified:
 
 - **SIMD-0326 — Alpenglow** (Votor + Rotor consensus, replacing PoH and
   Tower BFT). Approved by stake-weighted vote (September 2025, reported
-  98.27% in favour). Activation status unverified at drafting time;
-  this determines whether Part 5 stands or is replaced. Highest
-  priority verification item.
+  98.27% in favour). An independent client project reports it active
+  from epoch 1064 (2026-10-21); that is a secondary source, so the
+  activation is still unverified here. It determines whether Part 5
+  stands or is replaced. Highest priority verification item.
 - **SIMD-0286 — block compute limit to 100M CUs.** Client source
   carries the 100,000,000 constant and a "upon activation of SIMD-0286"
   path; one secondary source reports activation on 2026-07-29. Verify

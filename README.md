@@ -6,6 +6,10 @@
 
 A living, community-draft specification of the Solana protocol: SPEC.md plus the spec/ tree, governance, and changelog. Explicitly a community draft v0.1 — not an official Solana Foundation document and not endorsed by the Foundation.
 
+## Contributing
+
+See [CONTRIBUTING.md](CONTRIBUTING.md) and [SECURITY.md](SECURITY.md).
+
 ## Status
 
 Community draft v0.1 — spec in progress.
