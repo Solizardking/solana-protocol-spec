@@ -9,14 +9,20 @@
 > consensus protocol (Votor finality plus Rotor block dissemination,
 > replacing Proof of History and Tower BFT), was approved by a
 > stake-weighted validator vote in September 2025 (reported support:
-> 98.27%). Secondary sources available to this draft variously describe
-> its Mainnet activation as scheduled around the Agave 4.3 timeframe,
-> but this draft could not verify from a primary source that Alpenglow
-> has activated on Mainnet Beta. **Until that activation is verified,
-> this part describes the activated consensus: Proof of History and
-> Tower BFT.** If Alpenglow is live, this entire part is stale and MUST
-> be replaced in the same PR that records the activation (GOVERNANCE.md
-> §1) — this is the spec's highest-priority open item.
+> 98.27%). **Secondary evidence now says it is live:** an independent
+> client project reports Alpenglow active on Mainnet Beta from epoch
+> 1064 (2026-10-21) on Agave 4.4.2, with validators voting by BLS
+> messages aggregated into certificates rather than by vote
+> transactions, and the old `UpdateVoteState` path no longer accepted.
+> That report is not a primary source for this spec (no feature-account
+> key, activation slot or release note has been checked here), so under
+> the merge rule (GOVERNANCE.md §1) this part is **not yet replaced**.
+> **Treat Sections 5.1 to 5.4 as probably stale for current Mainnet:**
+> they describe Proof of History and Tower BFT as they stood before
+> that activation. The replacement PR must cite the feature-gate entry,
+> the activation epoch and slot, and the client versions, and it
+> replaces this whole part. This is the spec's highest-priority open
+> item.
 
 ## 5.1 Overview
 

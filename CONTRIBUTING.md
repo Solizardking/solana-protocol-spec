@@ -16,6 +16,3 @@ In short:
   `spec/08-protocol-changes.md` and `CHANGELOG.md` in the same pull request.
 - Editorial fixes (typos, wording, links) say so in the description and
   change no normative meaning.
-
-By contributing you agree your contribution is licensed under
-[CC BY 4.0](LICENSE).
